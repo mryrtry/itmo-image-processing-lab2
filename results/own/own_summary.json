@@ -12,82 +12,72 @@
   "source_fps": 29.5271796532291,
   "fps_source": "metadata",
   "frames": 383,
-  "found_frames": 314,
-  "lost_frames": 69,
-  "detection_rate": 0.8198433420365535,
+  "found_frames": 329,
+  "lost_frames": 54,
+  "detection_rate": 0.8590078328981723,
   "reference_frame_included": true,
-  "reference_keypoints": 247,
+  "reference_keypoints": 267,
   "reference_corners": [
     [
-      73.5999984741211,
-      278.3999938964844
+      60.79999923706055,
+      248.0
     ],
     [
-      598.4000244140625,
-      275.20001220703125
+      616.0,
+      254.40000915527344
     ],
     [
-      654.4000244140625,
-      1049.5999755859375
+      681.6000366210938,
+      1084.800048828125
     ],
     [
-      40.0,
-      1062.4000244140625
+      32.0,
+      1081.5999755859375
     ]
   ],
   "reference_views": [
     {
       "frame": 0,
       "scale": 1.0,
-      "keypoints": 247
+      "keypoints": 267
     },
     {
-      "frame": 18,
-      "scale": 0.7350169282239127,
-      "keypoints": 274
+      "frame": 15,
+      "scale": 0.765604694681753,
+      "keypoints": 319
     },
     {
-      "frame": 30,
-      "scale": 0.5595784742129176,
-      "keypoints": 270
+      "frame": 27,
+      "scale": 0.5646065314404082,
+      "keypoints": 239
     },
     {
-      "frame": 36,
-      "scale": 0.42459813377529637,
-      "keypoints": 228
+      "frame": 41,
+      "scale": 0.419937741925482,
+      "keypoints": 256
     },
     {
-      "frame": 49,
-      "scale": 0.32478959724989487,
-      "keypoints": 154
+      "frame": 58,
+      "scale": 0.28127565493391704,
+      "keypoints": 103
     },
     {
-      "frame": 62,
-      "scale": 0.23602956501688263,
-      "keypoints": 83
-    },
-    {
-      "frame": 76,
-      "scale": 0.18039034786263136,
-      "keypoints": 58
-    },
-    {
-      "frame": 358,
-      "scale": 0.12905219713176064,
-      "keypoints": 47
+      "frame": 71,
+      "scale": 0.20985068188661507,
+      "keypoints": 81
     }
   ],
-  "model_keypoints": 1361,
+  "model_keypoints": 1265,
   "found_by_method": {
     "reference": 1,
-    "sift": 293,
-    "optical_flow": 20
+    "sift": 303,
+    "optical_flow": 25
   },
-  "mean_detection_ms": 103.6596746069345,
-  "p95_detection_ms": 141.54209501866717,
-  "mean_reprojection_error_px": 1.001677536259825,
-  "total_seconds": 43.13017080002464,
-  "processing_fps": 8.880094673767932,
+  "mean_detection_ms": 109.6660958100793,
+  "p95_detection_ms": 148.92601500614546,
+  "mean_reprojection_error_px": 1.1597553030019854,
+  "total_seconds": 45.79090049996739,
+  "processing_fps": 8.364107187633769,
   "stopped_early": false,
   "config": {
     "max_features": 4000,
