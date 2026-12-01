@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+results/*
+!results/.gitkeep
+!results/metrics/*.csv
+!results/metrics/*.json
+!results/images/*.png
+data/videos/*
+!data/videos/.gitkeep
