@@ -1,0 +1,94 @@
+{
+  "input": "D:\\study\\images\\itmo-image-processing-lab2\\data\\videos\\own.mp4",
+  "outputs": {
+    "video": "D:\\study\\images\\itmo-image-processing-lab2\\results\\own\\own_tracked.mp4",
+    "csv": "D:\\study\\images\\itmo-image-processing-lab2\\results\\own\\own_tracking.csv",
+    "summary": "D:\\study\\images\\itmo-image-processing-lab2\\results\\own\\own_summary.json"
+  },
+  "width": 720,
+  "height": 1280,
+  "output_width": 720,
+  "output_height": 1280,
+  "source_fps": 29.5271796532291,
+  "fps_source": "metadata",
+  "frames": 383,
+  "found_frames": 329,
+  "lost_frames": 54,
+  "detection_rate": 0.8590078328981723,
+  "reference_frame_included": true,
+  "reference_keypoints": 267,
+  "reference_corners": [
+    [
+      60.79999923706055,
+      248.0
+    ],
+    [
+      616.0,
+      254.40000915527344
+    ],
+    [
+      681.6000366210938,
+      1084.800048828125
+    ],
+    [
+      32.0,
+      1081.5999755859375
+    ]
+  ],
+  "reference_views": [
+    {
+      "frame": 0,
+      "scale": 1.0,
+      "keypoints": 267
+    },
+    {
+      "frame": 15,
+      "scale": 0.765604694681753,
+      "keypoints": 319
+    },
+    {
+      "frame": 27,
+      "scale": 0.5646065314404082,
+      "keypoints": 239
+    },
+    {
+      "frame": 41,
+      "scale": 0.419937741925482,
+      "keypoints": 256
+    },
+    {
+      "frame": 58,
+      "scale": 0.28127565493391704,
+      "keypoints": 103
+    },
+    {
+      "frame": 71,
+      "scale": 0.20985068188661507,
+      "keypoints": 81
+    }
+  ],
+  "model_keypoints": 1265,
+  "found_by_method": {
+    "reference": 1,
+    "sift": 303,
+    "optical_flow": 25
+  },
+  "mean_detection_ms": 109.6660958100793,
+  "p95_detection_ms": 148.92601500614546,
+  "mean_reprojection_error_px": 1.1597553030019854,
+  "total_seconds": 45.79090049996739,
+  "processing_fps": 8.364107187633769,
+  "stopped_early": false,
+  "config": {
+    "max_features": 4000,
+    "max_dimension": 1280,
+    "ratio_threshold": 0.75,
+    "min_matches": 10,
+    "min_inlier_ratio": 0.4,
+    "ransac_threshold": 4.0,
+    "min_coverage": 0.02,
+    "min_similarity": 0.35,
+    "max_reference_views": 16,
+    "reference_scale_step": 1.3
+  }
+}
