@@ -1,0 +1,114 @@
+{
+  "input": "D:\\study\\images\\itmo-image-processing-lab2\\data\\videos\\mona-lisa.avi",
+  "outputs": {
+    "video": "D:\\study\\images\\itmo-image-processing-lab2\\results\\mona-lisa\\mona-lisa_tracked.mp4",
+    "csv": "D:\\study\\images\\itmo-image-processing-lab2\\results\\mona-lisa\\mona-lisa_tracking.csv",
+    "summary": "D:\\study\\images\\itmo-image-processing-lab2\\results\\mona-lisa\\mona-lisa_summary.json"
+  },
+  "width": 640,
+  "height": 360,
+  "output_width": 640,
+  "output_height": 360,
+  "source_fps": 29.97,
+  "fps_source": "metadata",
+  "frames": 558,
+  "found_frames": 558,
+  "lost_frames": 0,
+  "detection_rate": 1.0,
+  "reference_frame_included": true,
+  "reference_keypoints": 344,
+  "reference_corners": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      639.0,
+      0.0
+    ],
+    [
+      639.0,
+      359.0
+    ],
+    [
+      0.0,
+      359.0
+    ]
+  ],
+  "reference_views": [
+    {
+      "frame": 0,
+      "scale": 1.0,
+      "keypoints": 344
+    },
+    {
+      "frame": 27,
+      "scale": 0.7606080361446645,
+      "keypoints": 237
+    },
+    {
+      "frame": 48,
+      "scale": 0.5826142930130864,
+      "keypoints": 137
+    },
+    {
+      "frame": 68,
+      "scale": 0.4442908241482112,
+      "keypoints": 108
+    },
+    {
+      "frame": 95,
+      "scale": 0.33947465856642944,
+      "keypoints": 68
+    },
+    {
+      "frame": 116,
+      "scale": 0.2593042285105725,
+      "keypoints": 82
+    },
+    {
+      "frame": 139,
+      "scale": 0.19856368590835632,
+      "keypoints": 65
+    },
+    {
+      "frame": 167,
+      "scale": 0.15265802514458246,
+      "keypoints": 39
+    },
+    {
+      "frame": 204,
+      "scale": 0.1154609485733101,
+      "keypoints": 22
+    },
+    {
+      "frame": 257,
+      "scale": 0.08758711939828064,
+      "keypoints": 18
+    }
+  ],
+  "model_keypoints": 1120,
+  "found_by_method": {
+    "reference": 1,
+    "sift": 554,
+    "optical_flow": 3
+  },
+  "mean_detection_ms": 37.34597217246031,
+  "p95_detection_ms": 66.7439999873749,
+  "mean_reprojection_error_px": 0.6391020929256932,
+  "total_seconds": 22.009371199994348,
+  "processing_fps": 25.352836977012014,
+  "stopped_early": false,
+  "config": {
+    "max_features": 4000,
+    "max_dimension": 1280,
+    "ratio_threshold": 0.75,
+    "min_matches": 10,
+    "min_inlier_ratio": 0.4,
+    "ransac_threshold": 4.0,
+    "min_coverage": 0.02,
+    "min_similarity": 0.35,
+    "max_reference_views": 16,
+    "reference_scale_step": 1.3
+  }
+}
