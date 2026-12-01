@@ -193,6 +193,28 @@ python src/main.py data/videos/own.mp4 --output results/own --label Book --selec
 - **Reproj err px** — средняя ошибка репроекции в пикселях.
 - **Ref views** — количество эталонных представлений объекта, накопленных моделью.
 
+### Примеры работы алгоритма
+
+**1. Mona Lisa — исходное видео**
+
+![Результаты трекинга Mona Lisa](results/figures/mona-lisa_frames.png)
+
+**2. Mona Lisa — размытие**
+
+![Результаты трекинга при размытии](results/figures/mona-lisa-blur_frames.png)
+
+**3. Mona Lisa — сильное размытие**
+
+![Результаты трекинга при сильном размытии](results/figures/mona-lisa-blur-extra_frames.png)
+
+**4. Собственное видео**
+
+![Результаты трекинга собственного видео](results/figures/own_frames.png)
+
+**5. Simple Track**
+
+![Результаты трекинга Simple Track](results/figures/simple_track_frames.png)
+
 ### Анализ результатов
 
 **mona-lisa.avi**
