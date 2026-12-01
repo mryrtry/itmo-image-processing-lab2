@@ -11,23 +11,29 @@ def make_parser():
     parser = argparse.ArgumentParser(
         description="Трекинг плоского объекта по SIFT, оптическому потоку и гомографии"
     )
+
     parser.add_argument("input", type=Path, help="Видео или папка с видео")
     parser.add_argument("--output", type=Path, default=Path("output"),
                         help="Папка результатов (по умолчанию output)")
 
     region = parser.add_mutually_exclusive_group()
+
     region.add_argument("--roi", nargs=4, type=int, metavar=("X", "Y", "WIDTH", "HEIGHT"),
                         help="Прямоугольная область на первом кадре")
+
     region.add_argument("--corners", nargs=8, type=float,
                         metavar=("X1", "Y1", "X2", "Y2", "X3", "Y3", "X4", "Y4"),
                         help="Четыре угла по периметру объекта на первом кадре")
+
     region.add_argument("--select", action="store_true",
                         help="Выбрать четыре угла мышью для каждого видео")
 
     parser.add_argument("--show", action="store_true",
                         help="Показывать видео во время обработки")
+
     parser.add_argument("--label", default="Object",
                         help="Подпись рамки (латиницей)")
+
     parser.add_argument("--max-features", type=int, default=4000)
     parser.add_argument("--max-dimension", type=int, default=1280)
     parser.add_argument("--ratio", type=float, default=0.75)
