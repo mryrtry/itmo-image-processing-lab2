@@ -1,0 +1,104 @@
+{
+  "input": "D:\\study\\images\\itmo-image-processing-lab2\\data\\videos\\own.mp4",
+  "outputs": {
+    "video": "D:\\study\\images\\itmo-image-processing-lab2\\results\\own\\own_tracked.mp4",
+    "csv": "D:\\study\\images\\itmo-image-processing-lab2\\results\\own\\own_tracking.csv",
+    "summary": "D:\\study\\images\\itmo-image-processing-lab2\\results\\own\\own_summary.json"
+  },
+  "width": 1280,
+  "height": 720,
+  "output_width": 1280,
+  "output_height": 720,
+  "source_fps": 29.849869305350786,
+  "fps_source": "metadata",
+  "frames": 429,
+  "found_frames": 359,
+  "lost_frames": 70,
+  "detection_rate": 0.8368298368298368,
+  "reference_frame_included": true,
+  "reference_keypoints": 238,
+  "reference_corners": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1279.0,
+      0.0
+    ],
+    [
+      1279.0,
+      719.0
+    ],
+    [
+      0.0,
+      719.0
+    ]
+  ],
+  "reference_views": [
+    {
+      "frame": 0,
+      "scale": 1.0,
+      "keypoints": 238
+    },
+    {
+      "frame": 34,
+      "scale": 0.7543688532948694,
+      "keypoints": 358
+    },
+    {
+      "frame": 70,
+      "scale": 0.5791679261817085,
+      "keypoints": 271
+    },
+    {
+      "frame": 84,
+      "scale": 0.43922753172553497,
+      "keypoints": 272
+    },
+    {
+      "frame": 93,
+      "scale": 0.33279207158849755,
+      "keypoints": 236
+    },
+    {
+      "frame": 106,
+      "scale": 0.2476108213490293,
+      "keypoints": 219
+    },
+    {
+      "frame": 122,
+      "scale": 0.18678844699675987,
+      "keypoints": 114
+    },
+    {
+      "frame": 153,
+      "scale": 0.11933637008896696,
+      "keypoints": 38
+    }
+  ],
+  "model_keypoints": 1746,
+  "found_by_method": {
+    "reference": 1,
+    "sift": 320,
+    "optical_flow": 38
+  },
+  "mean_detection_ms": 119.39824696085698,
+  "p95_detection_ms": 182.77862999239,
+  "mean_reprojection_error_px": 0.9310168033288844,
+  "total_seconds": 55.40511400002288,
+  "processing_fps": 7.74296755349737,
+  "stopped_early": false,
+  "config": {
+    "max_features": 4000,
+    "max_dimension": 1280,
+    "ratio_threshold": 0.75,
+    "min_matches": 10,
+    "min_inlier_ratio": 0.4,
+    "ransac_threshold": 4.0,
+    "min_coverage": 0.02,
+    "min_similarity": 0.35,
+    "max_reference_views": 16,
+    "reference_scale_step": 1.3
+  }
+}
