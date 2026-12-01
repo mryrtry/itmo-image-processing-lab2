@@ -211,10 +211,6 @@ python src/main.py data/videos/own.mp4 --output results/own --label Book --selec
 
 ![Результаты трекинга собственного видео](results/figures/own_frames.png)
 
-**5. Simple Track**
-
-![Результаты трекинга Simple Track](results/figures/simple_track_frames.png)
-
 ### Анализ результатов
 
 **mona-lisa.avi**
